@@ -1,0 +1,63 @@
+
+[
+    {
+        "id": 1,
+        "title": "Getting Started with React",
+        "category": "Technology",
+        "description": "Learn the basics of React and understand how components make frontend development easier.",
+        "author": "Kajal",
+        "date": "December 01, 2026",
+        "readTime": "5 min read",
+        "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800"
+    },
+    {
+        "id": 2,
+        "title": "The Power of JavaScript",
+        "category": "Programming",
+        "description": "Explore JavaScript fundamentals and discover how it makes websites interactive.",
+        "author": "Kajal",
+        "date": "December 01, 2026",
+        "readTime": "4 min read",
+        "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=800"
+    },
+    {
+        "id": 3,
+        "title": "Why Web Development Matters",
+        "category": "Development",
+        "description": "Discover how web development connects people, businesses and ideas across the world.",
+        "author": "Kajal",
+        "date": "December 01, 2026",
+        "readTime": "6 min read",
+        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+    },
+    {
+        "id": 4,
+        "title": "Introduction to Python",
+        "category": "Programming",
+        "description": "Start your programming journey with Python, a beginner-friendly and powerful language.",
+        "author": "Kajal",
+        "date": "December 01, 2026",
+        "readTime": "5 min read",
+        "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=800"
+    },
+    {
+        "id": 5,
+        "title": "Creative Ideas for Beginners",
+        "category": "Creativity",
+        "description": "Learn how small ideas and consistent practice can help you build amazing projects.",
+        "author": "Kajal",
+        "date": "December 01, 2026",
+        "readTime": "3 min read",
+        "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800"
+    },
+    {
+        "id": 6,
+        "title": "Understanding Artificial Intelligence",
+        "category": "Technology",
+        "description": "Discover how AI works and how it is changing the way people solve problems.",
+        "author": "Kajal",
+        "date": "December 01, 2026",
+        "readTime": "7 min read",
+        "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+    }
+]
